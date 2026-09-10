@@ -58,7 +58,6 @@ __pycache__/
 docker-compose.override.yml
 
 # Environment files (may contain secrets)
-.env
 
 # Python virtual environments
 
@@ -68,7 +67,6 @@ venv/
 # ESP32 build cache (esp-idf-sys managed)
 
 .embuild/
-.env.local
 .env.*.local
 
 # Secret keys and credentials
@@ -126,3 +124,9 @@ target/openapi.json
 /v[0-9]*.toml
 .worktrees/
 .zero-to-5/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
